@@ -1,0 +1,6 @@
+inherits = "base16_default_dark"
+
+"ui.background" = { fg = "base05" }
+"ui.background.separator" = { fg = "base03" }
+"ui.linenr" = { fg = "base03" }
+"ui.linenr.selected" = { fg = "base05", modifiers = ["bold"] }
